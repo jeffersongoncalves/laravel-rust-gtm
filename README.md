@@ -2,6 +2,10 @@
 
 # Laravel Rust Gtm
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-gtm?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-gtm/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-gtm/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-gtm/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-gtm?style=flat-square)](LICENSE.md)
+
 [Google Tag Manager snippets](https://tagmanager.google.com) for [Laravel for Rust](https://laravel.com/rust), with its settings stored in the database: change them without a deploy.
 
 Rust port of [jeffersongoncalves/laravel-gtm](https://github.com/jeffersongoncalves/laravel-gtm). The settings live in the same `settings` rows (group `gtm`), through [laravel-rust-settings](https://github.com/jeffersongoncalves/laravel-rust-settings), so a PHP app and a Rust app can share them.
